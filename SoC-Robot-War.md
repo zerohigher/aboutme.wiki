@@ -1,1 +1,1 @@
-test
+#### This is an application that tracks hands with Microsoft Kinect.
