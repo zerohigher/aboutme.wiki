@@ -6,7 +6,7 @@
 
 ### Bluetooth Headset
 
-### Signal Processing
+### Touch Algorithm
 
 ### MDS Academy
 
