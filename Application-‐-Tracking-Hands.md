@@ -13,7 +13,8 @@ I used Kinect, which measures Z values regardless of lighting changes.
 　  
 ### Result
 ![image](https://github.com/zerohigher/aboutme/assets/7823633/12034cf0-dffc-4e1a-92f6-4c808bb3297b)
-![image](https://github.com/zerohigher/aboutme/assets/7823633/1bc9d4b0-848b-41ce-b665-5c0591203146)
+![image](https://github.com/zerohigher/aboutme/assets/7823633/1bc9d4b0-848b-41ce-b665-5c0591203146)  
+Demo : [https://youtu.be/dfAo_cnFIL4?si=5dRSLnMHq3HeiSvT](https://youtu.be/dfAo_cnFIL4?si=5dRSLnMHq3HeiSvT)
 　  
 　  
 ### Tech
