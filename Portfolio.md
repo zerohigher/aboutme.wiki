@@ -1,6 +1,6 @@
 ### Development DRM Framework
 
-### Hands on IVI Bluetooth : Appliction, Stack, Audio SIG
+### Hands on IVI Bluetooth
 
 ### Naver Mars
 
