@@ -6,7 +6,9 @@ I used Kinect, which measures Z values regardless of lighting changes.
 ### Descriptions
 1. It perform binarization.
 2. Applied a matrix to a binarized image.
-3. 
+3. You can find the center of a hand.
+4. Increase the radius until get the background.
+5. Go around circle and check for fingers.
 　  
 　  
 ### Result
