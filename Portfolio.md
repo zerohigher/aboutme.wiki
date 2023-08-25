@@ -10,6 +10,6 @@
 
 ### MDS Academy
 
-### MS Kinect
+### Tracking Hands Algorithm
 
 ### SoC Robot War
