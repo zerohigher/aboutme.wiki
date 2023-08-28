@@ -1,5 +1,8 @@
 ## Overview
-There was an intelligent robotics competition organized by KAIST.  
+It is an intelligent robotics competition to build the embedded engineer.  
+We were in a robot club and participated in competitions to improve our skills.
+
+It's about beating the competition and making it to the finalist.
 To be selected as a finalist, we need to implement an creative algorithm.  
 You must receive a high score based on the criteria below.  
 1. Implementation unique algorithm (30 points)  
