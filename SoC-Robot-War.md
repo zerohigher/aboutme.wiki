@@ -1,6 +1,6 @@
 ### Overview
-This is a competition held in South Korea.
-There was an intelligent robotics competition organized by KAIST.
+This is a competition held in South Korea.  
+There was an intelligent robotics competition organized by KAIST.  
 We were able to beat out 200:16 competition to make it to the finalist.
 　  
 　  
