@@ -2,22 +2,22 @@
 It is an intelligent robotics competition to build the embedded engineer.  
 We were in a robot club and participated in competitions to improve our skills.
 
-It's about beating the competition and making it to the finalist.
+It's about beating the competition and making it to the finalist.  
 To be selected as a finalist, we need to implement an creative algorithm.  
 You must receive a high score based on the criteria below.  
 1. Implementation unique algorithm (30 points)  
 2. Algorithm difficulty and recognition rate (50 points)  
-3. Completeness, stability (20 points)
+3. Completeness, stability (20 points)  
 　  
 　 　  
 ## Action
-Study most popular algorithms in image processing  
-Review and study invariant moment  
-Optimize algorithms with AP limits  
+- Study most popular algorithms in image processing  
+- Review and study invariant moment  
+- Optimize algorithms with AP limits  
 　  
 　 　  
 ## Tech
-C, USB Camera, Image Processing (without library), Invariant Moment Algorithm  
+C, USB Camera, Image Processing (without library), Invariant Moment  
 　  
 　 　  
 ## Result
