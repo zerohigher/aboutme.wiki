@@ -20,5 +20,5 @@
 * #### [Tracking Hands Algorithm](https://github.com/zerohigher/aboutme/wiki/Tracking-Hands-Application)
 　　   
 
-## Robot Competition
+## Robot Contest
 * #### [SoC Robot War](https://github.com/zerohigher/aboutme/wiki/SoC-Robot-War)
